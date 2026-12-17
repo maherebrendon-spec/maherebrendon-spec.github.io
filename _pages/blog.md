@@ -19,6 +19,9 @@ description: Occasional reflections on the ideas, places and experiences shaping
     {% if filename == "2026-11-14-Make-Africa-Machine-Readable" %}
       {% assign reflection_title = "Make Africa Machine-Readable" %}
     {% endif %}
+    {% if filename == "2026-12-17-AI-as-Practice-Not-Transcendence" %}
+      {% assign reflection_title = "AI as Practice, Not Transcendence" %}
+    {% endif %}
     <li>
       <time datetime="{{ published_on }}">{{ published_on | date: "%-d %B %Y" }}</time>
       <a href="{{ reflection.path | relative_url }}" target="_blank" rel="noopener noreferrer">
